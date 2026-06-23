@@ -1,0 +1,26 @@
+{
+    "chunks": [
+        {
+            "number": "02",
+            "title": "zerodha",
+            "start": 0.0,
+            "end": 50.0,
+            "text": "So hello everyone. Today I will be sharing with you the website that I have made which is the replica of Xeroda. So let's get started. So this is the front end part in which I have first styling I have used bootstrap here. Then as usual I have created sign in and logging page as well. And I have also mentioned a little bit about myself in about section. Then we have product section. Yeah, some details and all I have given it. And then we have pricing section. You can ignore the front end part. I'll tell you..."
+        },
+        {
+            "number": "02",
+            "title": "zerodha",
+            "start": 50.0,
+            "end": 124.0,
+            "text": "Then you can just log in. For this also I have used password as I think it is the easy way to implement login authentication and authorization. And your passwords are also secured and I have used JWT based token as well in order to generate the tokens. Authentication basically have did using JWT based token. So you can submit and you will come into this dashboard page in which you can buy and sell stocks. So whatever stocks you have to buy you can just click on it and you can choose the quantity whatever you want and then..."
+        },
+        {
+            "number": "02",
+            "title": "zerodha",
+            "start": 124.0,
+            "end": 180.0,
+            "text": "In order you can view all the orders that you have made. Then in holding sections you can see the graphs of the stocks which are so sell most in the market. So whatever stocks you are seeing in the holding section that is the part which is depicted in the graph section. Then you can see the positions as well. Then funds. And in order to make keep the app more fun I have implemented this four or four page as I haven't made the app section. And then you can just log out from that. That was the..."
+        }
+    ],
+    "text": " So hello everyone. Today I will be sharing with you the website that I have made which is the replica of Xeroda. So let's get started. So this is the front end part in which I have first styling I have used bootstrap here. Then as usual I have created sign in and logging page as well. And I have also mentioned a little bit about myself in about section. Then we have product section. Yeah, some details and all I have given it. And then we have pricing section. You can ignore the front end part. I'll tell you the functionality, main functionality of that. Then you can just log in. For this also I have used password as I think it is the easy way to implement login authentication and authorization. And your passwords are also secured and I have used JWT based token as well in order to generate the tokens. Authentication basically have did using JWT based token. So you can submit and you will come into this dashboard page in which you can buy and sell stocks. So whatever stocks you have to buy you can just click on it and you can choose the quantity whatever you want and then price. And in your orders you will see that that stock has get added in it. And you can also sell it also. And I have also mentioned about the I have also implemented pie chart as well as graphs. So in further section you will see graphs as well. In order you can view all the orders that you have made. Then in holding sections you can see the graphs of the stocks which are so sell most in the market. So whatever stocks you are seeing in the holding section that is the part which is depicted in the graph section. Then you can see the positions as well. Then funds. And in order to make keep the app more fun I have implemented this four or four page as I haven't made the app section. And then you can just log out from that. That was the basic part of the website. Thank you."
+}

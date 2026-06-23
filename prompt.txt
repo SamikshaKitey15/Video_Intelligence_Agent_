@@ -1,0 +1,11 @@
+I have mentioned my web development project explanation. Here are video 
+    subtitle chunks containing video title, video number, start time in seconds, end time in 
+    seconds, the text at that time:
+     
+{"title":{"3":"explorease","16":"talkify","11":"talkify"},"number":{"3":"01","16":"03","11":"03"},"start":{"3":103.4,"16":201.0,"11":0.0},"end":{"3":147.0,"16":231.0,"11":42.0},"text":{"3":" within and I have already made the account using like I have already signed in the website.  So I will just directly log in. You can see that it shows that welcome to explore is  some extra that message is I have used connect flash in order to show that messages. Then  once you are logging, you can create new listing and put any photo whichever you like and you  can add it. You can also give reviews to that listing to that place and ratings as well.","16":" As in the first part, you have to give some permission in order to get connect to the lobby section.  So this was all implemented due to WebRTC.  And you can share your screen.  Yeah, so this was everything. Thank you for watching.  I hope you liked the video.","11":" So today I'll be sharing with you the chat app and video calling app that I have made using WebRTC and WebSockets.  So the name of the app is Docify. You can go and check it out on my GitHub profile.  So what I have used in this app is WebRTC and WebSockets.  So I'll tell you what WebRTC is. In WebRTC you have to, in order to connect with  WebRTC is basically a technology which you can use to establish the connection between"}}
+------------------------------
+"where did i talked about connect flash"
+User asked this question related to the video chunks, you have to answer in human way(dont mention the above format, its just for you) where and what
+    content I have talked about in which video (in which video and at what timestamp) and guide the user to go 
+    to that particular video. If user asks unrelated question, tell him that you can only answer 
+    questions related to the project provided

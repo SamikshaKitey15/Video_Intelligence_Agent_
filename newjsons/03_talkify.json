@@ -1,0 +1,26 @@
+{
+    "chunks": [
+        {
+            "number": "03",
+            "title": "talkify",
+            "start": 0.0,
+            "end": 90.0,
+            "text": "So today I'll be sharing with you the chat app and video calling app that I have made using WebRTC and WebSockets. So the name of the app is Docify. You can go and check it out on my GitHub profile. So what I have used in this app is WebRTC and WebSockets. So I'll tell you what WebRTC is. In WebRTC you have to, in order to connect with WebRTC is basically a technology which you can use to establish the connection between in order to establish peer-to-peer connection. But why we use WebSockets? WebSockets basically is used to..."
+        },
+        {
+            "number": "03",
+            "title": "talkify",
+            "start": 91.0,
+            "end": 171.0,
+            "text": "And this also have used JWT based token. JWT based authentication, I mean. Then you have to just enter the code and the press connect button. You will enter in the lobby section in which you can just write your name and press connect. You will get this section where you can, where you will have the chat part in which you can send messages. Then you just have to give that local host link to the person with whom you want to get connected. So just paste that link here and give all the permission for my kind of..."
+        },
+        {
+            "number": "03",
+            "title": "talkify",
+            "start": 172.0,
+            "end": 231.0,
+            "text": "I have also implemented the screen recording functionality. And once you click on once you send message, hi, it will show your name. And the person will also be able to see the messages. This is all possible because of WebSockets. And you can close the mic and the permission for closing the mic and camera is because of the WebRTC. As in the first part, you have to give some permission in order to get connect to the lobby section. So this was all implemented due to WebRTC. And you can share your screen. Yeah, so this was everything...."
+        }
+    ],
+    "text": " So today I'll be sharing with you the chat app and video calling app that I have made using WebRTC and WebSockets. So the name of the app is Docify. You can go and check it out on my GitHub profile. So what I have used in this app is WebRTC and WebSockets. So I'll tell you what WebRTC is. In WebRTC you have to, in order to connect with WebRTC is basically a technology which you can use to establish the connection between in order to establish peer-to-peer connection. But why we use WebSockets? WebSockets basically is used to handle the, what I can say, flow. I'll just WebRTC handles peer-to-peer connection once the connection is established, but it cannot handle the connection part on it soon. So like the exchange of messages and offer, and I scan digits. Like, I scan digits basically has the network information. So that's where the WebSockets come in. And so let's get started with the app. So I had tried to keep the UaaS simple as I can, then just log in. And this also have used JWT based token. JWT based authentication, I mean. Then you have to just enter the code and the press connect button. You will enter in the lobby section in which you can just write your name and press connect. You will get this section where you can, where you will have the chat part in which you can send messages. Then you just have to give that local host link to the person with whom you want to get connected. So just paste that link here and give all the permission for my kind of camera. Enter your name and press connect. And you will see that other user getting connected here after some time. See? You can also chat with that person. You can send any message you want. I have also implemented the screen recording functionality. And once you click on once you send message, hi, it will show your name. And the person will also be able to see the messages. This is all possible because of WebSockets. And you can close the mic and the permission for closing the mic and camera is because of the WebRTC. As in the first part, you have to give some permission in order to get connect to the lobby section. So this was all implemented due to WebRTC. And you can share your screen. Yeah, so this was everything. Thank you for watching. I hope you liked the video."
+}

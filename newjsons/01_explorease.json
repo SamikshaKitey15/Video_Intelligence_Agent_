@@ -1,0 +1,26 @@
+{
+    "chunks": [
+        {
+            "number": "01",
+            "title": "explorease",
+            "start": 0.0,
+            "end": 67.24,
+            "text": "So, hello everyone. So, from so many days I just wanted to share with you all the project that I have made in very beginning of my learning, when I was just learning web development. So this was the project that I have made during that time. It is called as Explorries and what you can do in this website is that you can just review about the places you have visited. Like if you went to any place like Dubai, then you can just add the picture about that place and you can give information about it and make..."
+        },
+        {
+            "number": "01",
+            "title": "explorease",
+            "start": 67.24,
+            "end": 147.0,
+            "text": "information about it. And if you click on any of the listing, then you can get to see it in more detail. You will see who has created that listing and reviews of the people that have given to that place. You can also edit the functionality of deleting the listing. Then you can see as I have said that you can delete it as well. Then as that listing was not created by you. So, you have to in order to delete the listing, you have to first log within and I have already made the account using like..."
+        },
+        {
+            "number": "01",
+            "title": "explorease",
+            "start": 147.0,
+            "end": 178.72,
+            "text": "Then it will once you click on submit, it will get added in the review section as you can see that. This helps people to know if they have to visit the place or not. So, this was a short app that I have made during my learning time. You can also edit the listing. So, basic code operations I have did in it. Yeah, and that's all. That was the major functionality and then you can log out from that...."
+        }
+    ],
+    "text": " So, hello everyone. So, from so many days I just wanted to share with you all the project that I have made in very beginning of my learning, when I was just learning web development. So this was the project that I have made during that time. It is called as Explorries and what you can do in this website is that you can just review about the places you have visited. Like if you went to any place like Dubai, then you can just add the picture about that place and you can give information about it and make the listing. So that people can give reviews and rating and they can in that way the website will be interactable and you can people will get to know if they have to visit that place or not. So, I will show you the front end part which I have made using EGS templating. So, EGS basically is embedded JavaScript. So, if you will just roll down, you can see various listings and information about it. And if you click on any of the listing, then you can get to see it in more detail. You will see who has created that listing and reviews of the people that have given to that place. You can also edit the functionality of deleting the listing. Then you can see as I have said that you can delete it as well. Then as that listing was not created by you. So, you have to in order to delete the listing, you have to first log within and I have already made the account using like I have already signed in the website. So I will just directly log in. You can see that it shows that welcome to explore is some extra that message is I have used connect flash in order to show that messages. Then once you are logging, you can create new listing and put any photo whichever you like and you can add it. You can also give reviews to that listing to that place and ratings as well. Then it will once you click on submit, it will get added in the review section as you can see that. This helps people to know if they have to visit the place or not. So, this was a short app that I have made during my learning time. You can also edit the listing. So, basic code operations I have did in it. Yeah, and that's all. That was the major functionality and then you can log out from that."
+}
